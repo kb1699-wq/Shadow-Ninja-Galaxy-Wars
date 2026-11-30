@@ -500,3 +500,18 @@ swordUpgradeButton.addEventListener("click", function() {
   shopMessage.textContent =
     "Sword upgraded! Sword damage: " + swordDamage;
 });
+// Energy Upgrade
+energyUpgradeButton.addEventListener("click", function() {
+  if (coins < 50) {
+    shopMessage.textContent = "Not enough coins!";
+    return;
+  }
+
+  coins -= 50;
+  energyDamage += 25;
+
+  updateStats();
+
+  shopMessage.textContent =
+    "Energy upgraded! Energy damage: " + energyDamage;
+});
