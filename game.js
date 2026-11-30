@@ -483,3 +483,18 @@ healthUpgradeButton.addEventListener("click", function() {
   shopMessage.textContent =
     "Health upgraded! Maximum health: " + maxHealth;
 });
+// Sword Upgrade
+swordUpgradeButton.addEventListener("click", function() {
+  if (coins < 40) {
+    shopMessage.textContent = "Not enough coins!";
+    return;
+  }
+
+  coins -= 40;
+  swordDamage += 25;
+
+  updateStats();
+
+  shopMessage.textContent =
+    "Sword upgraded! Sword damage: " + swordDamage;
+});
