@@ -26,6 +26,8 @@ const energyUpgradeButton = document.getElementById("energy-upgrade");
 let maxHealth = 100;
 let swordDamage = 50;
 let energyDamage = 100;
+
+// Health Upgrade
 const worlds = [
   "Neon City",
   "Alien Jungle",
