@@ -78,6 +78,11 @@ function updateStats() {
   livesDisplay.textContent = "Lives: " + lives;
   coinsDisplay.textContent = "Coins: " + coins;
   xpDisplay.textContent = "XP: " + xp;
+
+  if (shopCoins) {
+    shopCoins.textContent = coins;
+  }
+
   saveGame();
 }
 
