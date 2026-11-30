@@ -410,7 +410,7 @@ function updatePlayer() {
           Math.abs(shot.x - enemy.x) < 35 &&
           Math.abs(shot.y - ninja.y) < 55
         ) {
-          damageEnemy(enemy, 100);
+          damageEnemy(enemy, energyDamage);
           shot.element.remove();
           projectiles.splice(projectiles.indexOf(shot), 1);
         }
