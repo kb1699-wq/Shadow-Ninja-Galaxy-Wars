@@ -467,3 +467,19 @@ function loadGame() {
 }
 
 loadGame();
+// Health Upgrade
+healthUpgradeButton.addEventListener("click", function() {
+  if (coins < 30) {
+    shopMessage.textContent = "Not enough coins!";
+    return;
+  }
+
+  coins -= 30;
+  maxHealth += 25;
+  health = Math.min(health + 25, maxHealth);
+
+  updateStats();
+
+  shopMessage.textContent =
+    "Health upgraded! Maximum health: " + maxHealth;
+});
