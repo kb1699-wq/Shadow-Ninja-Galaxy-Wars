@@ -434,6 +434,9 @@ function saveGame() {
     xp: xp,
     health: health,
     lives: lives
+    maxHealth: maxHealth,
+    swordDamage: swordDamage,
+    energyDamage: energyDamage
   };
 
   try {
@@ -459,8 +462,12 @@ function loadGame() {
     unlockedWorlds = Math.max(1, Math.min(10, data.unlockedWorlds || 1));
     coins = Math.max(0, data.coins || 0);
     xp = Math.max(0, data.xp || 0);
-    health = Math.max(0, Math.min(100, data.health ?? 100));
-    lives = Math.max(0, Math.min(3, data.lives ?? 3));
+    maxHealth = Math.max(100, data.maxHealth ?? 100);
+swordDamage = Math.max(50, data.swordDamage ?? 50);
+energyDamage = Math.max(100, data.energyDamage ?? 100);
+
+health = Math.max(0, Math.min(maxHealth, data.health ?? 100));
+lives = Math.max(0, Math.min(3, data.lives ?? 3));
 
     updateStats();
   } catch (error) {
