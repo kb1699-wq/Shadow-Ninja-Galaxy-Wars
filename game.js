@@ -16,7 +16,16 @@ const worldTitle = document.getElementById("world-title");
 const worldNumber = document.getElementById("world-number");
 const worldStatus = document.getElementById("world-status");
 const nextWorldButton = document.getElementById("next-world-button");
+const shopCoins = document.getElementById("shop-coins");
+const shopMessage = document.getElementById("shop-message");
 
+const healthUpgradeButton = document.getElementById("health-upgrade");
+const swordUpgradeButton = document.getElementById("sword-upgrade");
+const energyUpgradeButton = document.getElementById("energy-upgrade");
+
+let maxHealth = 100;
+let swordDamage = 50;
+let energyDamage = 100;
 const worlds = [
   "Neon City",
   "Alien Jungle",
