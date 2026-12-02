@@ -433,8 +433,8 @@ function saveGame() {
     coins: coins,
     xp: xp,
     health: health,
-    lives: lives
-    maxHealth: maxHealth,
+lives: lives,
+maxHealth: maxHealth,
     swordDamage: swordDamage,
     energyDamage: energyDamage
   };
