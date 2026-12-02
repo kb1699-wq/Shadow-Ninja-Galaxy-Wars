@@ -531,17 +531,12 @@ energyUpgradeButton.addEventListener("click", function() {
 });
 playAgainButton.addEventListener("click", function() {
   currentWorld = 0;
-  unlockedWorlds = 1;
 
   health = maxHealth;
   lives = 3;
-
-  coins = 0;
-  xp = 0;
 
   victoryScreen.hidden = true;
   startScreen.hidden = false;
 
   updateStats();
-  updateWorldInfo();
 });
