@@ -186,11 +186,14 @@ function completeWorld() {
   updateWorldInfo();
 
   if (currentWorld === 9) {
-    worldStatus.textContent = "GALAXY SAVED! YOU WIN!";
-    alert("Congratulations! You saved the galaxy!");
-  } else {
-    alert("World completed! You earned 25 coins and 50 XP.");
-  }
+  finalCoins.textContent = coins;
+  finalXP.textContent = xp;
+
+  worldScreen.hidden = true;
+  victoryScreen.hidden = false;
+} else {
+  alert("World completed! You earned 25 coins and 50 XP.");
+}
 }
 
 function startGame() {
