@@ -190,7 +190,6 @@ function completeWorld() {
 }
 
 function startGame() {
-  alert("START BUTTON CLICKED!");
   
   startScreen.hidden = true;
   worldScreen.hidden = false;
