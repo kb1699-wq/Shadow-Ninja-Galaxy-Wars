@@ -284,7 +284,7 @@ function swordAttack() {
       Math.abs(distance) < 90 &&
       distance * facing >= -25
     ) {
-      damageEnemy(enemy, 50);
+      damageEnemy(enemy, swordDamage);
     }
   });
 
