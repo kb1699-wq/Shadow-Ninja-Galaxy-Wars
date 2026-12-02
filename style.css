@@ -321,3 +321,53 @@ button:hover {
 #shop-message {
   color: #aaffcc;
 }
+#victory-screen {
+  text-align: center;
+  padding: 30px 15px;
+  background: linear-gradient(135deg, #090923, #24105c, #071d45);
+  color: white;
+  border: 3px solid #00eaff;
+  border-radius: 15px;
+  box-shadow: 0 0 25px #00eaff;
+}
+
+.victory-title {
+  color: #ffe600;
+  text-shadow: 0 0 15px #ff9900;
+  animation: victoryGlow 1.5s infinite alternate;
+}
+
+.victory-ninja {
+  font-size: 90px;
+  margin: 20px;
+  text-shadow: 0 0 20px #00eaff;
+}
+
+.final-score {
+  font-size: 20px;
+  color: #00ffff;
+  margin: 20px;
+}
+
+#play-again-button {
+  padding: 14px 28px;
+  background: #00cfff;
+  color: #07152d;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#play-again-button:hover {
+  background: #ffe600;
+}
+
+@keyframes victoryGlow {
+  from {
+    text-shadow: 0 0 8px #ff9900;
+  }
+  to {
+    text-shadow: 0 0 25px #ffe600;
+  }
+}
