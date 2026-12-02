@@ -51,7 +51,6 @@ let lastDash = 0;
 let lastSword = 0;
 let lastBlast = 0;
 let lastDamage = 0;
-
 let coins = 0;
 let xp = 0;
 let health = 100;
