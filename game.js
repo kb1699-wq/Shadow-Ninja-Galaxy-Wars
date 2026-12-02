@@ -1,5 +1,9 @@
 
 const startButton = document.getElementById("start-button");
+const victoryScreen = document.getElementById("victory-screen");
+const finalCoins = document.getElementById("final-coins");
+const finalXP = document.getElementById("final-xp");
+const playAgainButton = document.getElementById("play-again-button");
 const startScreen = document.getElementById("start-screen");
 const worldScreen = document.getElementById("world-screen");
 const player = document.getElementById("player");
