@@ -442,6 +442,6 @@ button:hover {
   box-shadow: 0 0 8px #54f5ff;
 }
 .robot-enemy {
-  background: red !important;
-  border: 5px solid yellow !important;
+  outline: 5px solid yellow !important;
+  outline-offset: -5px;
 }
