@@ -106,6 +106,9 @@ button:hover {
   box-shadow: 0 -5px 18px #27dfff;
 }
 
+
+/* 3D Dark Ninja - Electric Blue Stealth Armor */
+
 #player {
   position: absolute;
   bottom: 35px;
@@ -114,13 +117,31 @@ button:hover {
   height: 55px;
   display: grid;
   place-items: center;
-  background: #171126;
-  border: 2px solid #a45cff;
-  color: #d8b5ff;
+
+  background: linear-gradient(
+    135deg,
+    #30394d,
+    #080d1c 45%,
+    #172b48
+  );
+
+  border: 2px solid #168dff;
+  border-radius: 9px 9px 5px 5px;
+
+  color: #54f5ff;
   font-size: 29px;
-  box-shadow: 0 0 15px #913cff;
-  image-rendering: pixelated;
+
+  box-shadow:
+    0 0 8px #168dff,
+    0 0 18px #006eff,
+    inset 0 0 10px #245cff;
+
+  text-shadow: 0 0 10px #54f5ff;
+
+  image-rendering: auto;
+  transition: filter 0.15s ease;
 }
+
 
 #message {
   color: #63eaff;
@@ -370,4 +391,30 @@ button:hover {
   to {
     text-shadow: 0 0 25px #ffe600;
   }
+}
+
+/* Dark Ninja armor lighting */
+
+#player::before {
+  content: "";
+  position: absolute;
+  top: 5px;
+  left: 4px;
+  width: 30px;
+  height: 3px;
+  background: #54f5ff;
+  border-radius: 5px;
+  box-shadow: 0 0 8px #168dff;
+}
+
+#player::after {
+  content: "";
+  position: absolute;
+  bottom: 5px;
+  right: 4px;
+  width: 5px;
+  height: 16px;
+  background: #168dff;
+  border-radius: 5px;
+  box-shadow: 0 0 8px #54f5ff;
 }
