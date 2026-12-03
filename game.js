@@ -127,7 +127,7 @@ function clearEnemies() {
 function createEnemy(x) {
   const element = document.createElement("div");
   element.className = "robot-enemy";
-  element.textContent = "🤖";
+  element.innerHTML = '<span class="robot-visor"></span>';
   element.style.left = x + "px";
 
   const healthBar = document.createElement("div");
@@ -561,13 +561,3 @@ playAgainButton.addEventListener("click", function() {
   animation: visorGlow 1.5s infinite alternate;
 }
 
-@keyframes visorGlow {
-  from {
-    opacity: 0.7;
-    box-shadow: 0 0 6px #54f5ff;
-  }
-  to {
-    opacity: 1;
-    box-shadow: 0 0 18px #54f5ff, 0 0 28px #168dff;
-  }
-}
