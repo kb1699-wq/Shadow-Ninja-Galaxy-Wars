@@ -441,7 +441,14 @@ button:hover {
   border-radius: 5px;
   box-shadow: 0 0 8px #54f5ff;
 }
+/* Permanent 3D Robot Armor Outline */
+
 .robot-enemy {
-  outline: 5px solid yellow !important;
-  outline-offset: -5px;
+  outline: 2px solid #ff4242;
+  outline-offset: -2px;
+
+  box-shadow:
+    0 0 10px #ff3030,
+    0 0 18px #168dff,
+    inset 0 0 10px #344d70;
 }
