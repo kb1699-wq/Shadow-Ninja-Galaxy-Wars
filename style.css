@@ -452,3 +452,10 @@ button:hover {
     0 0 18px #168dff,
     inset 0 0 10px #344d70;
 }
+.robot-visor {
+  display: block !important;
+  width: 30px !important;
+  height: 12px !important;
+  background: cyan !important;
+  border: 2px solid white !important;
+}
