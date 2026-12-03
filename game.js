@@ -127,7 +127,7 @@ function clearEnemies() {
 function createEnemy(x) {
   const element = document.createElement("div");
   element.className = "robot-enemy";
-  element.textContent = "🤖";
+  element.innerHTML = '<span class="robot-visor"></span>';
   element.style.left = x + "px";
 
   const healthBar = document.createElement("div");
