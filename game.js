@@ -421,7 +421,8 @@ function updatePlayer() {
           Math.abs(shot.x - enemy.x) < 35 &&
           Math.abs(shot.y - ninja.y) < 55
         ) {
-          damageEnemy(enemy, energyDamage);
+createEnergyExplosion(enemy.x, ninja.y + 25);
+damageEnemy(enemy, energyDamage);        
           shot.element.remove();
           projectiles.splice(projectiles.indexOf(shot), 1);
         }
@@ -544,3 +545,17 @@ playAgainButton.addEventListener("click", function() {
 
   updateStats();
 });
+// Electric Blue Energy Explosion
+function createEnergyExplosion(x, y) {
+  const explosion = document.createElement("div");
+
+  explosion.className = "energy-explosion";
+  explosion.style.left = x + "px";
+  explosion.style.top = (areaHeight - y) + "px";
+
+  effects.appendChild(explosion);
+
+  setTimeout(function() {
+    explosion.remove();
+  }, 400);
+}
