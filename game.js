@@ -361,10 +361,13 @@ function updatePlayer() {
     ninja.y += ninja.velocityY;
 
     if (ninja.y <= 0) {
-      ninja.y = 0;
-      ninja.velocityY = 0;
-      ninja.jumps = 0;
-    }
+  ninja.y = 0;
+  ninja.velocityY = 0;
+  ninja.jumps = 0;
+  player.classList.remove("jumping");
+} else {
+  player.classList.add("jumping");
+}
 
     player.style.left = ninja.x + "px";
     player.style.bottom =
