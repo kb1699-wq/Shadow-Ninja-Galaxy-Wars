@@ -608,3 +608,35 @@ button:hover {
     drop-shadow(0 0 12px #54f5ff)
     drop-shadow(0 0 24px #168dff);
 }
+/* Electric Blue Energy Explosion */
+.energy-explosion {
+  position: absolute;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  pointer-events: none;
+  background: radial-gradient(
+    circle,
+    #ffffff 0%,
+    #54f5ff 20%,
+    #168dff 50%,
+    transparent 75%
+  );
+  box-shadow:
+    0 0 15px #54f5ff,
+    0 0 30px #168dff,
+    0 0 45px #006eff;
+  transform: translate(-50%, -50%);
+  animation: energyExplosion 0.4s ease-out forwards;
+}
+
+@keyframes energyExplosion {
+  from {
+    opacity: 1;
+    scale: 0.3;
+  }
+  to {
+    opacity: 0;
+    scale: 2.2;
+  }
+}
