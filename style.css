@@ -481,3 +481,45 @@ button:hover {
     box-shadow: 0 0 18px #54f5ff, 0 0 28px #168dff;
   }
 }
+/* =================================
+   ROBOT WALKING ANIMATION
+================================= */
+
+.robot-enemy {
+  animation:
+    robotWalk 0.7s ease-in-out infinite alternate,
+    robotArmorPulse 1.5s ease-in-out infinite alternate;
+}
+
+/* Robot movement */
+@keyframes robotWalk {
+  from {
+    transform: translateY(0) rotate(-2deg);
+  }
+
+  to {
+    transform: translateY(-5px) rotate(2deg);
+  }
+}
+
+/* Pulsing red and blue armor */
+@keyframes robotArmorPulse {
+  from {
+    box-shadow:
+      0 0 8px #ff3030,
+      0 0 14px #168dff,
+      inset 0 0 8px #344d70;
+  }
+
+  to {
+    box-shadow:
+      0 0 16px #ff3030,
+      0 0 28px #168dff,
+      inset 0 0 14px #54f5ff;
+  }
+}
+
+/* Keep the electric-blue visor glowing */
+.robot-visor {
+  animation: visorGlow 1.5s infinite alternate;
+}
