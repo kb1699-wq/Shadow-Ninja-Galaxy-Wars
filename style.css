@@ -161,14 +161,39 @@ button:hover {
   overflow: hidden;
 }
 
+/* 3D Electric Blue Energy Blast */
 .energy-blast {
   position: absolute;
-  width: 22px;
-  height: 22px;
+  width: 26px;
+  height: 26px;
   border-radius: 50%;
-  background: #54f5ff;
-  border: 3px solid white;
-  box-shadow: 0 0 15px #54f5ff;
+  background: radial-gradient(
+    circle at 35% 30%,
+    #ffffff 0%,
+    #a8ffff 20%,
+    #54f5ff 45%,
+    #168dff 75%,
+    #003cff 100%
+  );
+  border: 2px solid #a8ffff;
+  box-shadow:
+    0 0 8px #ffffff,
+    0 0 18px #54f5ff,
+    0 0 32px #168dff,
+    0 0 48px #006eff,
+    inset 0 0 10px #ffffff;
+  animation: energyPulse 0.35s ease-in-out infinite alternate;
+}
+
+@keyframes energyPulse {
+  from {
+    transform: scale(0.9);
+    filter: brightness(1);
+  }
+  to {
+    transform: scale(1.2);
+    filter: brightness(1.4);
+  }
 }
 
 .sword-effect {
