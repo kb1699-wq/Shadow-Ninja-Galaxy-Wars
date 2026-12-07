@@ -540,24 +540,3 @@ playAgainButton.addEventListener("click", function() {
 
   updateStats();
 });
-
-/* Electric Blue Robot Visor */
-
-.robot-visor {
-  display: block;
-  width: 27px;
-  height: 9px;
-  background: linear-gradient(
-    90deg,
-    #168dff,
-    #54f5ff,
-    #168dff
-  );
-  border-radius: 5px;
-  box-shadow:
-    0 0 8px #54f5ff,
-    0 0 16px #168dff,
-    0 0 25px #006eff;
-  animation: visorGlow 1.5s infinite alternate;
-}
-
