@@ -523,3 +523,48 @@ button:hover {
 .robot-visor {
   animation: visorGlow 1.5s infinite alternate;
 }
+/* =================================
+   DARK NINJA - ULTIMATE EFFECTS
+================================= */
+
+/* Blue aura while standing still */
+#player:not(.jumping):not(.dashing):not(.attacking) {
+  animation: ninjaAura 1.8s ease-in-out infinite alternate;
+}
+
+@keyframes ninjaAura {
+  from {
+    box-shadow:
+      0 0 8px #168dff,
+      0 0 16px #006eff,
+      inset 0 0 8px #245cff;
+  }
+
+  to {
+    box-shadow:
+      0 0 18px #54f5ff,
+      0 0 30px #168dff,
+      inset 0 0 14px #245cff;
+  }
+}
+
+/* Electric energy while jumping */
+#player.jumping {
+  filter:
+    drop-shadow(0 0 10px #54f5ff)
+    drop-shadow(0 0 18px #168dff);
+}
+
+/* Electric-blue dash trail */
+#player.dashing {
+  filter:
+    drop-shadow(-12px 0 8px #168dff)
+    drop-shadow(-25px 0 14px #54f5ff);
+}
+
+/* Electric sparks during sword attacks */
+#player.attacking {
+  filter:
+    drop-shadow(0 0 10px #54f5ff)
+    drop-shadow(0 0 22px #168dff);
+}
