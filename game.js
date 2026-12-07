@@ -197,7 +197,8 @@ function completeWorld() {
 }
 
 function startGame() {
-  
+    alert("START GAME FUNCTION IS RUNNING!");
+
   startScreen.hidden = true;
   worldScreen.hidden = false;
   gameStarted = true;
