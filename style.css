@@ -568,3 +568,18 @@ button:hover {
     drop-shadow(0 0 10px #54f5ff)
     drop-shadow(0 0 22px #168dff);
 }
+/* Electric Sword Attack Sparks */
+#player.attacking::before,
+#player.attacking::after {
+  background: #54f5ff;
+  box-shadow:
+    0 0 10px #54f5ff,
+    0 0 20px #168dff,
+    0 0 30px #006eff;
+}
+
+#player.attacking {
+  filter:
+    drop-shadow(0 0 12px #54f5ff)
+    drop-shadow(0 0 24px #168dff);
+}
